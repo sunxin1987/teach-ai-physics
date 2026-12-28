@@ -225,7 +225,7 @@ let taught = false, busy = false;
     apiKey = found;
     sessionStorage.setItem(KEY_STORAGE, found);
   }
-  history.replaceState(null, "", location.pathname + location.search);
+  window.history.replaceState(null, "", location.pathname + location.search);
 })();
 
 function setConnectedUI(){
