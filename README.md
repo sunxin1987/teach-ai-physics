@@ -1,6 +1,6 @@
 # Teach the AI Physics · 教 AI 学物理
 
-[![Made with Pollinations](https://img.shields.io/badge/Made%20with-Pollinations-6ea8fe?style=flat-square)](https://pollinations.ai)
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
 
 **Live app:** <!-- TODO: replace with the public app URL after deployment, e.g. https://sunxin1987.github.io/teach-ai-physics/ -->
 `https://<your-username>.github.io/teach-ai-physics/`
